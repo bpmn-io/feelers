@@ -1,6 +1,6 @@
 {
   "name": "feelers",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "description": "FEELers templating language interpreter.",
   "type": "module",
   "main": "lib/index.js",
