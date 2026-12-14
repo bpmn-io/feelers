@@ -6,6 +6,10 @@ All notable changes to [feelers](https://github.com/bpmn-io/feelers/tree/main/pa
 
 ___Note:__ Yet to be released changes appear here._
 
+## 3.3.0
+
+* `DEPS`: update to `@bpmn-io/feelin@7.2.0`
+
 ## 3.2.0
 
 * `DEPS`: update to `@bpmn-io/feelin@7`
